@@ -806,9 +806,12 @@ button {
 
 .case-buttons {
   margin: 2rem 0;
+  display: flex;
+  gap: 1rem;
 }
 
-.case-buttons button {
+.case-buttons button,
+.case-buttons .button {
   background: #f06292;
   color: white;
   border: none;
@@ -816,6 +819,10 @@ button {
   padding: 1rem 1.6rem;
   font-weight: 600;
   cursor: pointer;
+  display: inline-block;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
 }
 
 .case-sidebar h3 {

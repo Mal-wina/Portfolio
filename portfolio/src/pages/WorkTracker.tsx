@@ -34,6 +34,14 @@ function WorkTracker() {
 
                     <div className="case-buttons">
                         <button>Live Demo (In development)</button>
+                        <a
+                            href="https://github.com/Mal-wina/Work-Tracker"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="button"
+                        >
+                            GitHub
+                        </a>
                     </div>
 
                     <h3>Tech Stack</h3>
